@@ -35,20 +35,40 @@ void fibonacci_sum() {
     (void)acc;
 }
 
+void vector_max() {
+    std::vector<int> values;
+    values.push_back(11);
+    values.push_back(29);
+    values.push_back(7);
+    int best = values[0];
+    for (std::size_t i = 1; i < values.size(); ++i) {
+        if (values[i] > best) best = values[i];
+    }
+    (void)best;
+}
+
+void count_bits() {
+    unsigned int n = 0b10110101u;
+    int bits = 0;
+    while (n != 0) {
+        bits += static_cast<int>(n & 1u);
+        n >>= 1;
+    }
+    (void)bits;
+}
+
 extern "C" int eager_marble();
-extern "C" void placid_hollow();
-extern "C" void clever_signal();
-extern "C" void clever_orbit();
-extern "C" void prime_signal();
+extern "C" void brisk_canyon();
+extern "C" void silver_ember();
 
 int main() {
     reverse_text();
     swap_values();
     count_down();
     fibonacci_sum();
-    placid_hollow();
-    clever_signal();
-    clever_orbit();
-    prime_signal();
+    vector_max();
+    count_bits();
+    brisk_canyon();
+    silver_ember();
     return eager_marble();
 }
